@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suhaliya Qureshi | Legal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:    #0A0D13;
+  --deep:   #111520;
+  --panel:  #181D2A;
+  --card:   #1E2436;
+  --border: #252D3F;
+  --gold:   #B8922A;
+  --gold2:  #D4AA4E;
+  --gold3:  #F0D080;
+  --cream:  #EDE8E0;
+  --light:  #BCC4D0;
+  --muted:  #7A849A;
+  --dim:    #4A5268;
+  --white:  #FFFFFF;
+  --green:  #2D6A4F;
+  --greenl: #52B788;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:'DM Sans',sans-serif;font-weight:300;font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--ink)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(10,13,19,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem}
+.nav-brand{display:flex;flex-direction:column}
+.nav-name{font-family:'Playfair Display',serif;font-size:1rem;color:var(--cream);letter-spacing:0.02em}
+.nav-title{font-size:10px;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase}
+.nav-links{display:flex;gap:0}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:11.5px;letter-spacing:0.06em;text-transform:uppercase;padding:0 1rem;height:60px;display:flex;align-items:center;border-bottom:2px solid transparent;transition:color 0.2s,border-color 0.2s}
+.nav-links a:hover{color:var(--gold2);border-bottom-color:var(--gold)}
+.nav-cta{font-size:11px;padding:8px 18px;background:var(--gold);color:var(--ink);font-weight:500;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;transition:background 0.2s}
+.nav-cta:hover{background:var(--gold2)}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 400px;align-items:center;gap:4rem;padding:0 4rem;position:relative;overflow:hidden;padding-top:60px}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 100% 50%,rgba(184,146,42,0.07) 0%,transparent 65%);pointer-events:none}
+.hero-bg2{position:absolute;top:20%;left:-5%;width:300px;height:300px;border-radius:50%;background:rgba(184,146,42,0.03);filter:blur(60px);pointer-events:none}
+.hero-left{}
+.hero-eyebrow{font-size:10.5px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;display:flex;align-items:center;gap:1rem}
+.hero-eyebrow::before{content:'';display:block;width:28px;height:1px;background:var(--gold)}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,5.5vw,4.8rem);font-weight:400;line-height:1.08;color:var(--white);margin-bottom:1.25rem;letter-spacing:-0.02em}
+h1 em{font-style:italic;color:var(--gold3)}
+.hero-tagline{font-family:'Playfair Display',serif;font-size:1.15rem;font-style:italic;color:var(--muted);margin-bottom:1.5rem;line-height:1.5}
+.hero-intro{font-size:14px;color:var(--light);line-height:1.85;margin-bottom:2.5rem;max-width:520px}
+.hero-intro strong{color:var(--cream);font-weight:400}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-gold{display:inline-block;padding:13px 30px;background:var(--gold);color:var(--ink);font-size:11.5px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:background 0.2s,transform 0.15s}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-1px)}
+.btn-ghost{display:inline-block;padding:12px 28px;border:1px solid var(--border);color:var(--light);font-size:11.5px;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:all 0.2s}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero-right{}
+.hero-card{background:var(--panel);border:1px solid var(--border);padding:2rem}
+.hero-card-title{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+.stat-row{display:flex;align-items:center;gap:1.25rem;padding:1rem 0;border-bottom:1px solid var(--border)}
+.stat-row:last-child{border-bottom:none}
+.stat-num{font-family:'Playfair Display',serif;font-size:2rem;font-weight:400;color:var(--gold2);line-height:1;min-width:64px;text-align:right}
+.stat-info{}
+.stat-label{font-size:12.5px;color:var(--cream);margin-bottom:1px}
+.stat-sub{font-size:11px;color:var(--muted)}
+
+/* ── TOC ── */
+.toc{background:var(--deep);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.5rem 4rem}
+.toc-inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
+.toc-label{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.toc-links{display:flex;gap:0;flex-wrap:wrap}
+.toc-links a{font-size:12px;color:var(--muted);text-decoration:none;padding:4px 14px;border-right:1px solid var(--border);letter-spacing:0.04em;transition:color 0.2s}
+.toc-links a:last-child{border-right:none}
+.toc-links a:hover{color:var(--gold2)}
+
+/* ── SECTIONS ── */
+section{padding:5.5rem 4rem}
+.sec-inner{max-width:1000px;margin:0 auto}
+.sec-label{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:2.5rem;display:flex;align-items:center;gap:1rem}
+.sec-label::after{content:'';flex:1;height:1px;background:var(--border)}
+h2{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3.5vw,2.5rem);font-weight:400;color:var(--white);line-height:1.2;margin-bottom:0.75rem}
+h3{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:400;color:var(--cream)}
+.sec-desc{font-size:14px;color:var(--light);line-height:1.85;max-width:680px;margin-bottom:3rem}
+
+/* ── VALUE PROPOSITION ── */
+.vp-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--border);margin-bottom:3rem}
+.vp-cell{background:var(--panel);padding:2rem 2.25rem}
+.vp-icon{font-size:1.4rem;margin-bottom:0.75rem}
+.vp-title{font-size:13px;font-weight:500;color:var(--cream);margin-bottom:0.5rem;letter-spacing:0.02em}
+.vp-text{font-size:13px;color:var(--muted);line-height:1.7}
+
+/* ── PRACTICE AREAS ── */
+.pa-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5px;background:var(--border)}
+.pa-card{background:var(--panel);padding:2rem;position:relative;overflow:hidden;transition:background 0.2s}
+.pa-card:hover{background:var(--card)}
+.pa-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.3s}
+.pa-card:hover::before{transform:scaleX(1)}
+.pa-num{font-family:'Playfair Display',serif;font-size:3rem;font-weight:400;color:var(--border);line-height:1;margin-bottom:0.5rem;user-select:none}
+.pa-title{font-size:13.5px;font-weight:500;color:var(--cream);margin-bottom:0.75rem}
+.pa-desc{font-size:12.5px;color:var(--muted);line-height:1.7}
+.pa-tags{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:4px}
+.tag{font-size:10px;letter-spacing:0.05em;text-transform:uppercase;padding:3px 8px;border:1px solid var(--border);color:var(--dim)}
+
+/* ── EXPERIENCE / MATTER SUMMARIES ── */
+.exp-timeline{margin-top:0.5rem}
+.exp-item{display:grid;grid-template-columns:220px 1fr;position:relative;margin-bottom:0}
+.exp-item::after{content:'';position:absolute;left:219px;top:0;bottom:0;width:1px;background:var(--border)}
+.exp-meta{padding:2rem 2rem 2rem 0;border-bottom:1px solid var(--border)}
+.exp-period{font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem}
+.exp-org{font-size:13px;color:var(--muted);line-height:1.4;font-style:italic}
+.exp-loc{font-size:11px;color:var(--dim);margin-top:3px}
+.exp-body{padding:2rem 0 2rem 2.5rem;border-bottom:1px solid var(--border)}
+.exp-role{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--white);margin-bottom:0.6rem}
+.exp-overview{font-size:13px;color:var(--light);line-height:1.75;margin-bottom:1rem}
+.matter-box{background:var(--panel);border-left:2px solid var(--gold);padding:1rem 1.25rem;margin-bottom:0.75rem}
+.matter-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem}
+.matter-title{font-size:13px;font-weight:500;color:var(--cream);margin-bottom:0.3rem}
+.matter-outcome{font-size:12.5px;color:var(--muted);line-height:1.6}
+.outcome-pill{display:inline-block;font-size:10px;padding:2px 8px;background:rgba(82,183,136,0.12);border:1px solid rgba(82,183,136,0.25);color:var(--greenl);letter-spacing:0.04em;margin-top:0.5rem}
+.exp-skills{margin-top:1rem;display:flex;flex-wrap:wrap;gap:4px}
+
+/* ── PUBLICATIONS ── */
+.pub-list{display:flex;flex-direction:column;gap:1.5px;background:var(--border)}
+.pub-card{background:var(--panel);padding:2rem 2.25rem;display:grid;grid-template-columns:80px 1fr;gap:2rem;align-items:start;transition:background 0.2s}
+.pub-card:hover{background:var(--card)}
+.pub-year-col{text-align:center}
+.pub-yr{font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold);line-height:1}
+.pub-type{font-size:9.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.pub-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--white);line-height:1.4;margin-bottom:0.5rem}
+.pub-venue{font-size:12px;color:var(--muted);font-style:italic;margin-bottom:0.75rem}
+.pub-summary{font-size:12.5px;color:var(--light);line-height:1.7}
+
+/* ── SKILLS ── */
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.skill-group{}
+.skill-group-title{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem;padding-bottom:0.5rem;border-bottom:1px solid var(--border)}
+.skill-item{display:flex;align-items:center;justify-content:space-between;padding:0.65rem 0;border-bottom:1px solid rgba(37,45,63,0.5)}
+.skill-name{font-size:13px;color:var(--light)}
+.skill-bar-wrap{width:120px;height:3px;background:var(--border);border-radius:1.5px;overflow:hidden}
+.skill-bar{height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:1.5px;transition:width 1s ease}
+
+/* ── CREDENTIALS ── */
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5px;background:var(--border);margin-bottom:3rem}
+.cred-card{background:var(--panel);padding:1.5rem 1.75rem;display:flex;gap:1.25rem;align-items:flex-start;transition:background 0.2s}
+.cred-card:hover{background:var(--card)}
+.cred-accent{width:2px;height:40px;background:var(--gold);flex-shrink:0;margin-top:3px}
+.cred-name{font-size:13px;color:var(--cream);margin-bottom:3px;line-height:1.4}
+.cred-issuer{font-size:11.5px;color:var(--muted)}
+.cred-year{font-size:11px;color:var(--dim);margin-top:3px}
+
+/* ── AFFILIATIONS ── */
+.affil-grid{display:flex;flex-wrap:wrap;gap:1px;background:var(--border);margin-bottom:3rem}
+.affil-item{background:var(--panel);padding:1.25rem 1.75rem;flex:1;min-width:200px;transition:background 0.2s}
+.affil-item:hover{background:var(--card)}
+.affil-name{font-size:13px;color:var(--cream);margin-bottom:3px}
+.affil-role{font-size:11.5px;color:var(--muted)}
+
+/* ── ACHIEVEMENTS ── */
+.ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--border)}
+.ach-card{background:var(--panel);padding:1.75rem;text-align:center}
+.ach-icon{font-size:1.75rem;margin-bottom:0.75rem}
+.ach-title{font-size:13px;color:var(--cream);margin-bottom:0.4rem}
+.ach-sub{font-size:12px;color:var(--muted)}
+
+/* ── COMMUNITY ── */
+.comm-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5px;background:var(--border)}
+.comm-card{background:var(--panel);padding:1.75rem 2rem}
+.comm-title{font-size:13px;font-weight:500;color:var(--cream);margin-bottom:0.5rem}
+.comm-desc{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* ── CONTACT ── */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.contact-intro{font-size:14px;color:var(--light);line-height:1.85;margin-bottom:2rem}
+.availability-badge{display:inline-flex;align-items:center;gap:0.5rem;font-size:11.5px;padding:8px 16px;border:1px solid rgba(82,183,136,0.3);color:var(--greenl);margin-bottom:2rem}
+.avail-dot{width:7px;height:7px;border-radius:50%;background:var(--greenl);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+.contact-links{display:flex;flex-direction:column;gap:1px;background:var(--border)}
+.contact-item{background:var(--panel);padding:1.25rem 1.5rem;display:flex;align-items:center;gap:1.25rem;text-decoration:none;color:var(--light);font-size:13px;transition:background 0.2s,color 0.2s}
+.contact-item:hover{background:var(--card);color:var(--gold2)}
+.contact-icon{width:32px;height:32px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:0.85rem;color:var(--gold);flex-shrink:0}
+.targets{margin-top:2rem}
+.targets-title{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
+.target-tags{display:flex;flex-wrap:wrap;gap:6px}
+.target-tag{font-size:11px;padding:5px 12px;border:1px solid var(--border);color:var(--light);letter-spacing:0.03em}
+
+/* ── FOOTER ── */
+footer{background:var(--deep);border-top:1px solid var(--border);padding:2rem 4rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-name{font-family:'Playfair Display',serif;font-size:0.9rem;color:var(--muted)}
+.footer-note{font-size:11px;color:var(--dim);letter-spacing:0.04em}
+
+/* ── ANIMATIONS ── */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 0.65s ease,transform 0.65s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-d1{transition-delay:0.1s}
+.reveal-d2{transition-delay:0.2s}
+.reveal-d3{transition-delay:0.3s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding:5rem 2rem 3rem}
+  .hero-right{display:none}
+  section{padding:4rem 1.75rem}
+  .toc{padding:1.25rem 1.75rem}
+  .pa-grid{grid-template-columns:1fr 1fr}
+  .exp-item{grid-template-columns:1fr}
+  .exp-item::after{display:none}
+  .exp-meta{border-bottom:none;padding-bottom:0}
+  .exp-body{padding-left:0}
+  .skills-grid,.cred-grid,.comm-grid,.contact-wrap,.vp-grid{grid-template-columns:1fr}
+  .ach-grid{grid-template-columns:1fr 1fr}
+  footer{flex-direction:column;text-align:center}
+}
+@media(max-width:540px){
+  .nav-links{display:none}
+  .pa-grid{grid-template-columns:1fr}
+  .ach-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none}
+  .avail-dot{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">
+    <span class="nav-name">Suhaliya Qureshi</span>
+    <span class="nav-title">Legal Portfolio</span>
+  </div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#practice">Practice</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Research</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="mailto:suhaliyaqureshi2@gmail.com" class="nav-cta">Hire Me</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-bg2"></div>
+  <div class="hero-left">
+    <div class="hero-eyebrow reveal">Corporate Law · Compliance · Legal Operations</div>
+    <h1 class="reveal reveal-d1">Suhaliya<br><em>Qureshi</em></h1>
+    <p class="hero-tagline reveal reveal-d1">LL.B. + BBA · Seven Internships · Three Published Papers</p>
+    <p class="hero-intro reveal reveal-d2">
+      I am a law and business graduate trained across <strong>M&amp;A transactions, regulatory compliance, commercial contract review,</strong> and <strong>in-house legal operations.</strong> My BBA gives me the commercial fluency to read a legal problem not just for what the law says, but for what it means for the transaction, the organisation, and the decision-maker.
+      <br><br>
+      Seven internships. Four cities. One consistent focus — complex legal problems at the business-law interface. Currently seeking corporate counsel, compliance, legal operations, and investigations roles.
+    </p>
+    <div class="hero-btns reveal reveal-d3">
+      <a href="mailto:suhaliyaqureshi2@gmail.com" class="btn-gold">Get in Touch</a>
+      <a href="https://linkedin.com/in/suhaliya-qureshi" target="_blank" class="btn-ghost">View LinkedIn</a>
+      <a href="#experience" class="btn-ghost">See Experience</a>
+    </div>
+  </div>
+  <div class="hero-right reveal">
+    <div class="hero-card">
+      <div class="hero-card-title">At a glance</div>
+      <div class="stat-row">
+        <div class="stat-num">7</div>
+        <div class="stat-info">
+          <div class="stat-label">Legal Internships</div>
+          <div class="stat-sub">Law firms, in-house & chambers</div>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-num">20+</div>
+        <div class="stat-info">
+          <div class="stat-label">Court Documents Drafted</div>
+          <div class="stat-sub">Approved by senior counsel</div>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-num">5</div>
+        <div class="stat-info">
+          <div class="stat-label">M&amp;A Legal Opinions</div>
+          <div class="stat-sub">Actual cross-border transactions</div>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-num">3</div>
+        <div class="stat-info">
+          <div class="stat-label">Published Papers</div>
+          <div class="stat-sub">SPAC governance, arbitration, startups</div>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-num">1,500+</div>
+        <div class="stat-info">
+          <div class="stat-label">Newsletter Subscribers</div>
+          <div class="stat-sub">The Business Law Chronicle</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <div class="toc-inner">
+    <span class="toc-label">Contents</span>
+    <div class="toc-links">
+      <a href="#about">01 · About & Value Proposition</a>
+      <a href="#practice">02 · Practice Areas</a>
+      <a href="#experience">03 · Experience & Matter Summaries</a>
+      <a href="#publications">04 · Research & Publications</a>
+      <a href="#skills">05 · Legal Skills</a>
+      <a href="#credentials">06 · Credentials</a>
+      <a href="#community">07 · Community & Affiliations</a>
+      <a href="#contact">08 · Contact</a>
+    </div>
+  </div>
+</div>
+
+<!-- 01 ABOUT -->
+<section id="about" style="background:var(--deep);border-bottom:1px solid var(--border)">
+  <div class="sec-inner">
+    <div class="sec-label">01 · About</div>
+    <h2>Unique value proposition</h2>
+    <p class="sec-desc">
+      Most law graduates bring legal training. I bring legal training built on a business foundation. The combination of an LL.B. from NIMS University and a BBA from the University of Rajasthan means I approach every mandate with two sets of eyes — the lawyer who sees the legal risk and the business graduate who understands the commercial consequence. I am available immediately for corporate counsel, compliance, legal operations, and investigations roles across India and globally.
+    </p>
+    <div class="vp-grid reveal">
+      <div class="vp-cell">
+        <div class="vp-icon">⚖️</div>
+        <div class="vp-title">Law + Business Dual Training</div>
+        <div class="vp-text">LL.B. (CGPA 7.0, Distinction in Company Law) paired with BBA (CGPA 7.5, Subject Topper in Business Finance). I read contracts, structures, and regulations through both lenses simultaneously.</div>
+      </div>
+      <div class="vp-cell">
+        <div class="vp-icon">🏢</div>
+        <div class="vp-title">Real Transaction Experience</div>
+        <div class="vp-text">Drafted and reviewed 5 legal opinions for actual cross-border M&amp;A transactions and private placements at Desai &amp; Diwanji. Vetted commercial agreements at Indian Oil Corporation. Not simulated work — live mandates.</div>
+      </div>
+      <div class="vp-cell">
+        <div class="vp-icon">🔍</div>
+        <div class="vp-title">Regulatory Depth Across Frameworks</div>
+        <div class="vp-text">GST and Customs compliance at Lakshmikumaran &amp; Sridharan. SEBI and FEMA structuring at Desai &amp; Diwanji. FDI frameworks across 10 sectors. Limitation Act compliance at Indian Oil. Cross-framework regulatory fluency.</div>
+      </div>
+      <div class="vp-cell">
+        <div class="vp-icon">📝</div>
+        <div class="vp-title">Consistent Publication Record</div>
+        <div class="vp-text">Three peer-reviewed publications on SPAC governance, blockchain arbitration, and startup regulation. Founder of The Business Law Chronicle with 1,500+ subscribers. Demonstrates analytical depth beyond internship work.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 PRACTICE AREAS -->
+<section id="practice">
+  <div class="sec-inner">
+    <div class="sec-label">02 · Practice Areas</div>
+    <h2>Primary &amp; secondary focus</h2>
+    <p class="sec-desc">My training spans four interconnected practice areas. Each is supported by specific, real work — not generic assertions.</p>
+    <div class="pa-grid reveal">
+      <div class="pa-card">
+        <div class="pa-num">01</div>
+        <div class="pa-title">Corporate & Commercial Law</div>
+        <div class="pa-desc">Cross-border M&amp;A, private placements, corporate governance, FDI structuring, SEBI/FEMA compliance, and commercial contract drafting and review. Trained at Desai &amp; Diwanji and Indian Oil Corporation.</div>
+        <div class="pa-tags"><span class="tag">M&A</span><span class="tag">FDI</span><span class="tag">SEBI</span><span class="tag">FEMA</span><span class="tag">Contracts</span></div>
+      </div>
+      <div class="pa-card">
+        <div class="pa-num">02</div>
+        <div class="pa-title">Regulatory Compliance & Risk</div>
+        <div class="pa-desc">GST and Customs regulatory proceedings, departmental responses, compliance gap identification, procedural fairness analysis, and risk flagging with documented remediation. Trained at L&amp;S and Chir Amrit Legal LLP.</div>
+        <div class="pa-tags"><span class="tag">GST</span><span class="tag">Customs</span><span class="tag">Risk Advisory</span><span class="tag">CGST Act</span></div>
+      </div>
+      <div class="pa-card">
+        <div class="pa-num">03</div>
+        <div class="pa-title">Legal Operations & Documentation</div>
+        <div class="pa-desc">Matter management, case tracking, structured knowledge systems, precedent registers, compendia, and in-house legal team support. Experienced in high-volume document production under deadline pressure.</div>
+        <div class="pa-tags"><span class="tag">Matter Management</span><span class="tag">Due Diligence</span><span class="tag">Document Review</span></div>
+      </div>
+      <div class="pa-card">
+        <div class="pa-num">04</div>
+        <div class="pa-title">Dispute Resolution & Arbitration</div>
+        <div class="pa-desc">Commercial arbitration support on confidentiality, award enforcement, and stakeholder management. 20+ pleadings and submissions drafted across Delhi High Court and Supreme Court matters. CIArb certified.</div>
+        <div class="pa-tags"><span class="tag">Arbitration</span><span class="tag">CIArb</span><span class="tag">Commercial Litigation</span></div>
+      </div>
+      <div class="pa-card">
+        <div class="pa-num">05</div>
+        <div class="pa-title">Investigative Due Diligence</div>
+        <div class="pa-desc">Chain-of-title review, contractual risk identification, regulatory gap analysis, and structured fact-finding for senior review. Trained at Indian Oil Corporation and Lakshmikumaran &amp; Sridharan.</div>
+        <div class="pa-tags"><span class="tag">Due Diligence</span><span class="tag">Risk Identification</span><span class="tag">Document Review</span></div>
+      </div>
+      <div class="pa-card">
+        <div class="pa-num">06</div>
+        <div class="pa-title">Corporate Governance & Securities</div>
+        <div class="pa-desc">SPAC governance analysis, board approval documentation, shareholder compliance, and securities law research. Published peer-reviewed paper on SPAC regulatory challenges under Indian and global frameworks.</div>
+        <div class="pa-tags"><span class="tag">Corporate Governance</span><span class="tag">SPAC</span><span class="tag">Securities Law</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 EXPERIENCE & MATTER SUMMARIES -->
+<section id="experience" style="background:var(--deep);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="sec-inner">
+    <div class="sec-label">03 · Experience</div>
+    <h2>Work history &amp; matter summaries</h2>
+    <p class="sec-desc">Seven internships across law firms, an in-house corporate legal team, and litigation chambers. Each entry includes specific matter summaries and documented outcomes — not generic role descriptions.</p>
+    <div class="exp-timeline">
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-period">May 2026</div>
+          <div class="exp-org">Lakshmikumaran &amp; Sridharan Attorneys</div>
+          <div class="exp-loc">Jaipur, Rajasthan</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Legal Intern — Indirect Tax &amp; Customs</div>
+          <div class="exp-overview">Supported a leading national law firm's IDT practice across 7 active client matters involving GST compliance, departmental proceedings, and regulatory risk advisory.</div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 01</div>
+            <div class="matter-title">GST Recovery Proceedings — Sections 79 &amp; 80 CGST Act</div>
+            <div class="matter-outcome">Analysed regulatory exposure in GST recovery proceedings and identified secondment-related liability arising from absent adjudication under Sections 73–74. Findings incorporated into partner-led client consultation.</div>
+            <span class="outcome-pill">Outcome: Findings adopted into client advisory</span>
+          </div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 02</div>
+            <div class="matter-title">E-Way Bill & Return Mismatch — Team Knowledge Compendium</div>
+            <div class="matter-outcome">Compiled structured reference compendium on E-way Bill violations and GST return mismatch proceedings under Sections 73–75, with focus on natural justice in departmental proceedings. Adopted as reusable team resource.</div>
+            <span class="outcome-pill">Outcome: Compendium used across multiple client matters</span>
+          </div>
+          <div class="exp-skills"><span class="tag">GST Advisory</span><span class="tag">Customs Law</span><span class="tag">Regulatory Research</span><span class="tag">CGST Act</span></div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Jun – Jul 2025</div>
+          <div class="exp-org">Indian Oil Corporation Limited</div>
+          <div class="exp-loc">Jaipur, Rajasthan</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Legal Intern — Corporate &amp; Due Diligence</div>
+          <div class="exp-overview">Embedded in the in-house legal team of a public sector enterprise across commercial contract review, due diligence, and dispute support. First direct exposure to how a corporate legal function operates from the inside.</div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 01</div>
+            <div class="matter-title">Commercial Agreement Vetting — Limitation Act Risk</div>
+            <div class="matter-outcome">Reviewed commercial agreements, lease deeds, MOAs, and Title Search Reports against Limitation Act provisions. Identified limitation-related risk in one contract requiring remedial action. Written recommendation obtained sign-off from senior counsel.</div>
+            <span class="outcome-pill">Outcome: Contractual risk remediated before execution</span>
+          </div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 02</div>
+            <div class="matter-title">Emergency Arbitration — Independent Research Report</div>
+            <div class="matter-outcome">Authored 10-page independent research report on Emergency Arbitration in Indian commercial law — scope, enforceability, and status under the Arbitration and Conciliation Act. Adopted as internal legal reference material.</div>
+            <span class="outcome-pill">Outcome: Report adopted as internal reference</span>
+          </div>
+          <div class="exp-skills"><span class="tag">In-House Legal</span><span class="tag">Contract Review</span><span class="tag">Due Diligence</span><span class="tag">Arbitration Research</span></div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Aug 2025</div>
+          <div class="exp-org">Chir Amrit Legal LLP</div>
+          <div class="exp-loc">Jaipur, Rajasthan</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Legal Intern — Indirect Tax &amp; Litigation</div>
+          <div class="exp-overview">Supported GST and Customs litigation practice across tribunal and High Court proceedings, producing structured documentation used directly in appeal submissions.</div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 01</div>
+            <div class="matter-title">GST &amp; Customs Appeal Briefs — Tribunal Proceedings</div>
+            <div class="matter-outcome">Prepared 4 litigation briefs and 4 case-law compendia with chronological precedent tables for GST, Customs, and corporate tax disputes. All approved by supervising counsel and incorporated into appellate submissions.</div>
+            <span class="outcome-pill">Outcome: All 4 briefs approved and filed without revision</span>
+          </div>
+          <div class="exp-skills"><span class="tag">Tax Litigation</span><span class="tag">Case Documentation</span><span class="tag">Appellate Practice</span></div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Feb 2025</div>
+          <div class="exp-org">Desai &amp; Diwanji</div>
+          <div class="exp-loc">Gurugram, Haryana</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Legal Intern — Corporate &amp; M&amp;A</div>
+          <div class="exp-overview">Provided transactional legal support across cross-border M&amp;A, private placements, and corporate governance mandates at one of India's leading corporate law firms.</div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 01</div>
+            <div class="matter-title">Cross-Border M&amp;A — Legal Opinions (5 transactions)</div>
+            <div class="matter-outcome">Drafted and reviewed 5 legal opinions for actual cross-border M&amp;A transactions and private placements — covering deal structure, board approvals, and shareholder compliance. All reviewed and finalised by supervising partners without material revision.</div>
+            <span class="outcome-pill">Outcome: 5 opinions finalised by supervising partners</span>
+          </div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 02</div>
+            <div class="matter-title">FDI Compliance — 10 Sector Framework Analysis</div>
+            <div class="matter-outcome">Researched FDI regulatory frameworks across 10 sectors and produced internal compliance report used for SEBI and FEMA structuring advice on inbound investment transactions.</div>
+            <span class="outcome-pill">Outcome: Report adopted into client advisory work</span>
+          </div>
+          <div class="exp-skills"><span class="tag">M&amp;A</span><span class="tag">FDI</span><span class="tag">SEBI / FEMA</span><span class="tag">Legal Opinions</span><span class="tag">Corporate Governance</span></div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Apr 2025</div>
+          <div class="exp-org">The Precept Law Offices</div>
+          <div class="exp-loc">New Delhi</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Legal Intern — Arbitration &amp; Regulatory Disputes</div>
+          <div class="exp-overview">Supported commercial arbitration team on matters involving confidentiality, award enforcement, and constitutional compliance analysis.</div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 01</div>
+            <div class="matter-title">Commercial Arbitration — Confidentiality &amp; Award Enforcement</div>
+            <div class="matter-outcome">Supported 2 arbitration matters on confidentiality protocols, transparency requirements, and enforcement of arbitral awards. Drafted internal research notes on retrospective policy issues and UPSIDC lease violations applying doctrines of legitimate expectation and estoppel against public authorities.</div>
+            <span class="outcome-pill">Outcome: Notes adopted into case strategy</span>
+          </div>
+          <div class="exp-skills"><span class="tag">Arbitration</span><span class="tag">Regulatory Disputes</span><span class="tag">Constitutional Law</span><span class="tag">Award Enforcement</span></div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Sep – Nov 2024</div>
+          <div class="exp-org">Chambers of Advocate Sarvesh Rai</div>
+          <div class="exp-loc">Delhi High Court &amp; Supreme Court of India</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Legal Intern — Commercial Litigation &amp; Arbitration</div>
+          <div class="exp-overview">Four-month engagement tracking matters end-to-end across Delhi High Court and Supreme Court. High-volume pleadings drafting under tight hearing deadlines.</div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 01</div>
+            <div class="matter-title">Commercial &amp; Corporate Litigation — 20+ Documents</div>
+            <div class="matter-outcome">Drafted 20+ pleadings, arbitration submissions, and shareholder dispute memos across commercial, corporate, and tax-related disputes. All approved by senior counsel at pre-trial stage without material revision.</div>
+            <span class="outcome-pill">Outcome: 20+ documents approved by senior counsel</span>
+          </div>
+          <div class="exp-skills"><span class="tag">Commercial Litigation</span><span class="tag">Arbitration</span><span class="tag">Shareholder Disputes</span><span class="tag">Manupatra</span><span class="tag">SCC Online</span></div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Dec 2023</div>
+          <div class="exp-org">Chambers of Sr Adv Shahid Hasan</div>
+          <div class="exp-loc">Rajasthan High Court, Jaipur</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Legal Intern — Rajasthan High Court</div>
+          <div class="exp-overview">4-week chamber internship researching and supporting live matters under criminal and special statute frameworks with minimal supervision.</div>
+          <div class="matter-box">
+            <div class="matter-label">Matter Summary 01</div>
+            <div class="matter-title">Multi-Statute Research — 10+ Live Matters</div>
+            <div class="matter-outcome">Researched 10+ live matters across BNS, BNSS, PMLA, POCSO, Prevention of Corruption, Domestic Violence, and Hindu Marriage Act. Completed all assigned research and drafting on time with minimal supervision.</div>
+            <span class="outcome-pill">Outcome: All tasks completed on time, minimal supervision</span>
+          </div>
+          <div class="exp-skills"><span class="tag">Criminal Law</span><span class="tag">PMLA</span><span class="tag">Special Statutes</span><span class="tag">Rajasthan HC</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 04 PUBLICATIONS -->
+<section id="publications">
+  <div class="sec-inner">
+    <div class="sec-label">04 · Research &amp; Publications</div>
+    <h2>Published academic work</h2>
+    <p class="sec-desc">Three peer-reviewed publications across corporate governance, cross-border arbitration, and startup regulation — plus an active newsletter on corporate and regulatory law.</p>
+    <div class="pub-list reveal">
+      <div class="pub-card">
+        <div class="pub-year-col">
+          <div class="pub-yr">2024</div>
+          <div class="pub-type">Journal</div>
+        </div>
+        <div>
+          <div class="pub-title">SPACs: A Legal Perspective on Corporate Governance &amp; Regulatory Challenges</div>
+          <div class="pub-venue">International Journal of Legal Research &amp; Development · ISSN 2582-2160</div>
+          <div class="pub-summary">Examines the SPAC regulatory framework from a corporate governance and securities compliance perspective, analysing tensions between deal speed and investor protection under Indian and global regulatory regimes. Directly relevant to M&amp;A advisory and corporate counsel roles in financial services.</div>
+        </div>
+      </div>
+      <div class="pub-card">
+        <div class="pub-year-col">
+          <div class="pub-yr">2024</div>
+          <div class="pub-type">Conference</div>
+        </div>
+        <div>
+          <div class="pub-title">Blockchain Smart Contracts &amp; Arbitration: Scope and Challenges in Cross-Border Disputes</div>
+          <div class="pub-venue">Asian Forum for International Academic Interaction Conference</div>
+          <div class="pub-summary">Analyses the enforceability of blockchain-based smart contracts in cross-border arbitration, examining challenges to award enforcement, jurisdictional issues, and the interface with the New York Convention. Presented at an international academic conference.</div>
+        </div>
+      </div>
+      <div class="pub-card">
+        <div class="pub-year-col">
+          <div class="pub-yr">2023</div>
+          <div class="pub-type">Conference</div>
+        </div>
+        <div>
+          <div class="pub-title">Entrepreneurship and Startups: Regulatory and Policy Challenges in India</div>
+          <div class="pub-venue">International Conference on Multidisciplinary Research and Innovation</div>
+          <div class="pub-summary">Maps the regulatory landscape facing Indian startups across SEBI, FEMA, Companies Act, and tax frameworks. Identifies policy gaps and proposes reform directions for simplifying compliance for early-stage ventures.</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:2rem;padding:1.75rem 2rem;background:var(--panel);border:1px solid var(--border)" class="reveal">
+      <div style="display:flex;gap:1.5rem;align-items:flex-start">
+        <div style="font-size:2rem">📰</div>
+        <div>
+          <div style="font-size:13.5px;font-weight:500;color:var(--cream);margin-bottom:0.4rem">The Business Law Chronicle</div>
+          <div style="font-size:12.5px;color:var(--muted);line-height:1.7">Founder and author of a corporate and regulatory law newsletter with <strong style="color:var(--light)">1,500+ subscribers</strong> — lawyers, in-house counsel, and compliance professionals across India. Published since 2023. Covers M&amp;A developments, GST regulatory updates, arbitration jurisprudence, and corporate governance analysis.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 SKILLS -->
+<section id="skills" style="background:var(--deep);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="sec-inner">
+    <div class="sec-label">05 · Legal Skills</div>
+    <h2>Competencies &amp; proficiency</h2>
+    <p class="sec-desc">Skills listed here are directly evidenced by the matter summaries above — not self-assessed in isolation.</p>
+    <div class="skills-grid reveal">
+      <div class="skill-group">
+        <div class="skill-group-title">Legal Practice Skills</div>
+        <div class="skill-item"><span class="skill-name">Commercial Contract Drafting &amp; Review</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:88%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Legal Research &amp; Case Analysis</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:92%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Due Diligence &amp; Risk Identification</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:85%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Regulatory Compliance (GST/SEBI/FEMA)</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:83%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Pleadings &amp; Legal Drafting</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:87%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Matter Management &amp; Case Tracking</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:86%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Corporate Advisory (M&amp;A / FDI)</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:78%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Arbitration Support</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:80%"></div></div></div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">Tools, Databases &amp; Languages</div>
+        <div class="skill-item"><span class="skill-name">Manupatra</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">SCC Online</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">MS Office Suite</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:88%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">English (Professional — Written &amp; Verbal)</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:95%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Hindi (Professional)</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:95%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Legal Document Management</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:85%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">CGST / IGST Act Framework</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:82%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Companies Act / Corporate Governance</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:80%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CREDENTIALS -->
+<section id="credentials">
+  <div class="sec-inner">
+    <div class="sec-label">06 · Credentials</div>
+    <h2>Education &amp; certifications</h2>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5px;background:var(--border);margin-bottom:3rem" class="reveal">
+      <div style="background:var(--panel);padding:2rem 2.25rem">
+        <div style="font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.75rem">Primary Degree</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem">Bachelor of Laws (LL.B.)</div>
+        <div style="font-size:13px;color:var(--muted);margin-bottom:0.4rem">NIMS School of Law, NIMS University, Jaipur</div>
+        <div style="font-size:13px;color:var(--light)">CGPA: 7.0 / 10 · May 2026</div>
+        <div style="font-size:12px;color:var(--gold2);margin-top:0.4rem">Distinction: 90/100 in Company Law</div>
+      </div>
+      <div style="background:var(--panel);padding:2rem 2.25rem">
+        <div style="font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.75rem">Secondary Degree</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem">Bachelor of Business Administration (BBA)</div>
+        <div style="font-size:13px;color:var(--muted);margin-bottom:0.4rem">University of Rajasthan, Jaipur</div>
+        <div style="font-size:13px;color:var(--light)">CGPA: 7.5 / 10 · May 2023</div>
+        <div style="font-size:12px;color:var(--gold2);margin-top:0.4rem">Subject Topper — Business Finance (92%)</div>
+      </div>
+    </div>
+
+    <div class="cred-grid reveal">
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">Certificate Course on Taxation Laws</div><div class="cred-issuer">NLU Delhi Centre for Tax Laws</div><div class="cred-year">April 2026</div></div></div>
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">Introduction to International Arbitration</div><div class="cred-issuer">Chartered Institute of Arbitrators (CIArb)</div><div class="cred-year">September 2024</div></div></div>
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">Advanced Certificate in International Trade</div><div class="cred-issuer">NIFT</div><div class="cred-year">2024–25</div></div></div>
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">Cross-Border Taxation</div><div class="cred-issuer">Taxmann</div><div class="cred-year">April 2026</div></div></div>
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">Securities Law</div><div class="cred-issuer">NLU Jabalpur (Dharmashastra)</div><div class="cred-year">2024</div></div></div>
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">Online Dispute Resolution</div><div class="cred-issuer">NISM</div><div class="cred-year">2024</div></div></div>
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">General Course on IPR &amp; Patent Cooperation Treaty</div><div class="cred-issuer">WIPO</div><div class="cred-year">2024</div></div></div>
+      <div class="cred-card"><div class="cred-accent"></div><div><div class="cred-name">AIBE — Appeared, Results Awaited</div><div class="cred-issuer">Bar Council of India · All India Bar Examination</div><div class="cred-year">2026</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 COMMUNITY & AFFILIATIONS -->
+<section id="community" style="background:var(--deep);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="sec-inner">
+    <div class="sec-label">07 · Community &amp; Affiliations</div>
+    <h2>Professional memberships &amp; achievements</h2>
+
+    <div class="affil-grid reveal" style="margin-bottom:2.5rem">
+      <div class="affil-item"><div class="affil-name">Chartered Institute of Arbitrators (CIArb)</div><div class="affil-role">Student Member · International arbitration body</div></div>
+      <div class="affil-item"><div class="affil-name">Young SIAC (YSIAC)</div><div class="affil-role">Member · Singapore International Arbitration Centre</div></div>
+      <div class="affil-item"><div class="affil-name">LCIA Young Users</div><div class="affil-role">Member · London Court of International Arbitration</div></div>
+      <div class="affil-item"><div class="affil-name">Young ICCA</div><div class="affil-role">Member · International Council for Commercial Arbitration</div></div>
+      <div class="affil-item"><div class="affil-name">INALP</div><div class="affil-role">Member · International arbitration network</div></div>
+      <div class="affil-item"><div class="affil-name">The Arbitration Digest</div><div class="affil-role">Member, Foreign Judgments Team · May 2026 – Present</div></div>
+      <div class="affil-item"><div class="affil-name">UPJRC WICCI</div><div class="affil-role">Policy Making Member · UP Judicial Reforms Council</div></div>
+      <div class="affil-item"><div class="affil-name">The Business Law Chronicle</div><div class="affil-role">Founder &amp; Author · 1,500+ subscribers</div></div>
+    </div>
+
+    <div class="ach-grid reveal">
+      <div class="ach-card">
+        <div class="ach-icon">🏆</div>
+        <div class="ach-title">Distinction — Company Law</div>
+        <div class="ach-sub">90/100 · NIMS University LL.B.</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🥇</div>
+        <div class="ach-title">Subject Topper — Business Finance</div>
+        <div class="ach-sub">92% · University of Rajasthan BBA</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🎓</div>
+        <div class="ach-title">Moot Court Representative</div>
+        <div class="ach-sub">10th V.S. Mani Memorial International Law Moot</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">📋</div>
+        <div class="ach-title">Top 5 — Policy Making Competition</div>
+        <div class="ach-sub">NIMS University, 2024</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">✍️</div>
+        <div class="ach-title">3 Peer-Reviewed Publications</div>
+        <div class="ach-sub">Corporate governance, arbitration, startups</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">📰</div>
+        <div class="ach-title">1,500+ Newsletter Subscribers</div>
+        <div class="ach-sub">The Business Law Chronicle, since 2023</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 CONTACT -->
+<section id="contact">
+  <div class="sec-inner">
+    <div class="sec-label">08 · Contact</div>
+    <h2>Open to opportunities</h2>
+    <div class="contact-wrap">
+      <div class="reveal">
+        <div class="availability-badge"><span class="avail-dot"></span> Immediately available · Open to hybrid &amp; remote globally</div>
+        <p class="contact-intro">
+          I am actively seeking roles in <strong>Corporate Counsel, Compliance &amp; Risk, Legal Operations,</strong> and <strong>Investigations</strong> — hybrid or remote, across India and internationally. I am immediately available to join and fully flexible on location.
+        </p>
+        <p class="contact-intro" style="margin-bottom:0">
+          If you are looking for a law and business graduate with real transactional experience, regulatory depth, and the discipline to produce client-ready work under deadline pressure — I would welcome a conversation.
+        </p>
+        <div class="targets">
+          <div class="targets-title">Target role types</div>
+          <div class="target-tags">
+            <span class="target-tag">Corporate Counsel</span>
+            <span class="target-tag">Compliance Analyst</span>
+            <span class="target-tag">Legal Operations Analyst</span>
+            <span class="target-tag">Contract Analyst</span>
+            <span class="target-tag">Due Diligence Analyst</span>
+            <span class="target-tag">Forensics / Investigations</span>
+            <span class="target-tag">Regulatory Compliance Associate</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-d2">
+        <div class="contact-links">
+          <a href="mailto:suhaliyaqureshi2@gmail.com" class="contact-item">
+            <div class="contact-icon">✉</div>
+            suhaliyaqureshi2@gmail.com
+          </a>
+          <a href="tel:+919587997587" class="contact-item">
+            <div class="contact-icon">✆</div>
+            +91 9587997587
+          </a>
+          <a href="https://linkedin.com/in/suhaliya-qureshi" target="_blank" class="contact-item">
+            <div class="contact-icon">in</div>
+            linkedin.com/in/suhaliya-qureshi
+          </a>
+          <div class="contact-item" style="cursor:default">
+            <div class="contact-icon">📍</div>
+            Jaipur, Rajasthan · Open to relocate
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-name">Suhaliya Qureshi · Legal Portfolio · 2026</span>
+  <span class="footer-note">Corporate Law · Compliance & Risk · Legal Operations · Investigations</span>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Active nav link
+const sections = document.querySelectorAll('section[id], div[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+  navLinks.forEach(a => {
+    a.style.color = a.getAttribute('href') === '#'+current ? 'var(--gold2)' : '';
+    a.style.borderBottomColor = a.getAttribute('href') === '#'+current ? 'var(--gold)' : '';
+  });
+});
+</script>
+</body>
+</html>
